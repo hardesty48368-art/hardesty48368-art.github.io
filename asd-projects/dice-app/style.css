@@ -1,0 +1,19 @@
+#die {
+  height: 100px;
+  width: 100px;
+  position: absolute;
+  background-color: rgb(255, 255, 255); /* Feel free to customize */
+  border-radius: 15px;
+  outline: 7.5px solid rgb(0,0,0);
+}
+#die > div {
+  transform: translate(-50%, -50%);
+}
+body {
+  background-color: grey;
+    min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  background-color: grey;
+}
