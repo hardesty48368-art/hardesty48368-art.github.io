@@ -3,6 +3,8 @@
 $(document).ready(function () {
   render($("#display"), image);
   $("#apply").on("click", applyAndRender);
+  $("#reddify").on("click", applyReddify);
+  $("#decBlue").on("click", applyBlueify);
   $("#reset").on("click", resetAndRender);
 });
 
@@ -20,15 +22,21 @@ function resetAndRender() {
 // all of your apply functions
 function applyAndRender() {
   // Multiple TODOs: Call your apply function(s) here
-applyFilter(reddify);
-applyFilterNoBackground(decreaseBlue);
-applyFilter(increaseGreenByBlue);
-applyFilterNoBackground(reddify);
-
+  applyFilterNoBackground(increaseGreenByBlue);
   
 
   // do not change the below line of code
   render($("#display"), image);
+}
+
+function applyReddify(){
+  applyFilterNoBackground(reddify)
+  render($("#display"), image)
+}
+
+function applyBlueify(){
+  applyFilterNoBackground(decreaseBlue)
+  render($("#display"), image)
 }
 
 /////////////////////////////////////////////////////////
